@@ -1,26 +1,50 @@
 # Fuel-Master
 
-Fuel Master is a fuel management addon for GeoFS that adds a layer of realism to your flights.  
-It’s designed to be used with the **bookmarklet method** — be sure to follow the steps below to get started smoothly.
+**Fuel Master** is an advanced fuel management addon for GeoFS, designed to bring greater realism and control to your virtual flights.
+It features real-time fuel monitoring, an advanced flight fuel planner, aircraft-specific fuel calculations, and a redesigned flight-computer interface.
+Fuel Master is available in two versions: Bookmarklet and Tampermonkey. Choose whichever installation method suits your setup.
 
 
 ## What Is Fuel Master?
 
-**Fuel Master** helps bring your virtual flights closer to reality.  
-It handles everything from planning your fuel load based on distance and speed, to monitoring real-time fuel burn during the flight — all from inside a sleek, easy-to-use cockpit panel. Whether you're flying short hops or long hauls, it's your go-to fuel buddy.
+**Fuel Master** brings a more realistic fuel management experience to GeoFS.
+From calculating the fuel required for an entire flight to monitoring live fuel consumption, it provides the tools needed to manage your aircraft's fuel throughout a journey.
+Whether you're flying a short regional route or a long-haul international flight, Fuel Master helps you plan, monitor, and manage your fuel from a single cockpit panel.
 
 
-## How to Install
+### How to Install
 
-Getting started is simple:
+Fuel Master supports two installation methods.
 
-1. Copy the full Bookmarklet script.
+1. Copy the full [Bookmarklet.js](https://github.com/Pilot-8055/Fuel-Master/blob/main/bookmarklet.js) script.
 2. Create a new bookmark in your browser.
 3. Paste the script into the **URL** field of that bookmark.
-4. Open [GeoFS](https://geo-fs.com) in your browser.
+4. Open [GeoFS](https://beta.geo-fs.com) in your browser.
 5. After your aircraft and scenery are fully loaded, click the bookmark.
 6. You'll see a button for **FUEL MASTER** appear inside the bottom toolbar. Click it. Then, you're ready to fly.
 
+
+
+#### Method 1: Tampermonkey (Recommended)
+
+The Tampermonkey version makes installation and access easier by managing Fuel Master as a userscript.
+
+1. Install the Tampermonkey browser extension.
+2. Open file [userscript.js](https://github.com/Pilot-8055/Fuel-Master/blob/main/userscript.js) Tampermonkey userscript.
+3. Copy the Script.
+4. Paste it into a new Tampermonkey userscript.
+5. Save the Tampermonkey userscript.
+6. Open GeoFS.
+7. Fuel Master will load automatically.
+
+#### Method 2: Bookmarklet
+
+1. Copy the full [Bookmarklet.js](https://github.com/Pilot-8055/Fuel-Master/blob/main/bookmarklet.js) script.
+2. Create a new bookmark in your browser.
+3. Paste the script into the **URL** field of that bookmark.
+4. Open [GeoFS](https://beta.geo-fs.com) in your browser.
+5. After your aircraft and scenery are fully loaded, click the bookmark.
+6. You'll see a button for **FUEL MASTER** appear inside the bottom toolbar. Click it. Then, you're ready to fly.
 
 ## How to Use It
 
@@ -35,10 +59,13 @@ Getting started is simple:
 
 ## Key Features
 
-- Live fuel consumption based on throttle input.
-- Easy-to-use fuel calculator with reserve and taxi margins.
-- Auto engine shutdown when fuel tanks are empty.
-- Refueling allowed only while on the ground.
-- Clean UI with live aircraft detection and data.
-- Compact HUD Bar for quick views.
-- Dark Mode for night flights.
+- **Live Fuel Consumption:** Fuel burn dynamically responds to throttle, altitude, speed, outside temperature, and QNH. The addon also uses the game's own engine fuel-flow data when available.
+- **Real-Time Fuel Tracking:** Fuel consumption is calculated using elapsed time, independently of frame rate.
+- **Advanced Fuel Planner:** Calculates fuel requirements across different phases of flight, with a detailed breakdown and tank-capacity warnings.
+- **Aircraft-Specific Calculations:** Fuel parameters are adapted to the selected aircraft.
+- **Fly Time Estimation:** Displays estimated remaining flight time based on onboard fuel and current fuel consumption.
+- **Automatic Engine Cut-Off:** Engines shut down when fuel reaches zero and can restart after refuelling.
+- **Ground Refuelling:** Refuelling is permitted only while the aircraft is on the ground.
+- **Compact HUD Bar:** Provides quick access to essential fuel information during flight.
+- **Customisable Interface:** Features Light and Dark themes, refined panels, and a redesigned flight-computer-style interface.
+- **Aircraft Information:** Displays aircraft-specific engine details, fuel capacities, and tank configurations.
